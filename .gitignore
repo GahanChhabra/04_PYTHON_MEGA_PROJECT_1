@@ -1,0 +1,16 @@
+# Secrets and Credentials
+.env
+
+# Python folders
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+(MARTINenv)/
+
+# Operating system files
+.DS_Store
+Thumbs.db
